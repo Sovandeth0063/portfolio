@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# Unredacted certificates and originals: never publish
+/originals-private/
+/certificate/
+/images/certificate/
+/draft/
