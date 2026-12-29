@@ -1,10 +1,11 @@
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { ArrowUpRight, ChevronLeft, ChevronRight, X } from "lucide-react";
 import { techStackData, projectsData } from "../data/content";
 import Dialog from "./Dialog";
 import { Reveal } from "./Motion";
 import { TechIcon } from "./TechIcons";
 
+const INITIAL_COUNT = 6;
 const DISCIPLINES = [
   "Core Stack",
   "AI & NLP",
@@ -127,19 +128,30 @@ export function TechModal({ tech, onClose, onNavigateTech, onOpenProject }) {
 
 export default function TechStackSection({ onSelectTech }) {
   const [activeDiscipline, setActiveDiscipline] = useState("Core Stack");
+  const [showAll, setShowAll] = useState(false);
+  const sectionRef = useRef(null);
 
   const getCount = (discipline) => {
     if (discipline === "All Tools") return techStackData.length;
     return techStackData.filter((t) => t.disciplines.includes(discipline)).length;
   };
 
-  const visibleTools =
+  const matchingTools =
     activeDiscipline === "All Tools"
       ? techStackData
       : techStackData.filter((t) => t.disciplines.includes(activeDiscipline));
+  const visibleTools = showAll
+    ? matchingTools
+    : matchingTools.slice(0, INITIAL_COUNT);
+
+  const toggleAll = () => {
+    // Collapsing removes rows above the button, so return to the top.
+    if (showAll) sectionRef.current.scrollIntoView();
+    setShowAll(!showAll);
+  };
 
   return (
-    <div id="tech-stack" className="pt-16 sm:pt-20 scroll-mt-12">
+    <div ref={sectionRef} id="tech-stack" className="pt-16 sm:pt-20 scroll-mt-12">
       {/* Content Container */}
       <div>
         <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10">
@@ -165,7 +177,10 @@ export default function TechStackSection({ onSelectTech }) {
               <button
                 key={discipline}
                 type="button"
-                onClick={() => setActiveDiscipline(discipline)}
+                onClick={() => {
+                  setActiveDiscipline(discipline);
+                  setShowAll(false);
+                }}
                 className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium transition-colors ${
                   active
                     ? "bg-zinc-950 text-white dark:bg-white dark:text-zinc-950"
@@ -186,7 +201,10 @@ export default function TechStackSection({ onSelectTech }) {
         </div>
 
         {/* 3-Column Tech Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div
+          id="tech-grid"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
+        >
           {visibleTools.map((tech, idx) => (
             <Reveal key={tech.id} delay={Math.min(idx, 5) * 40} distance={10} duration={440}>
               <button
@@ -219,6 +237,20 @@ export default function TechStackSection({ onSelectTech }) {
             </Reveal>
           ))}
         </div>
+
+        {matchingTools.length > INITIAL_COUNT && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              aria-expanded={showAll}
+              aria-controls="tech-grid"
+              onClick={toggleAll}
+              className="min-h-[44px] rounded-full border border-zinc-400 dark:border-white/25 px-6 text-[15px] font-medium text-zinc-950 dark:text-white hover:bg-zinc-950 hover:text-white dark:hover:bg-white dark:hover:text-zinc-950 transition-colors"
+            >
+              {showAll ? "See less" : "See more"}
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

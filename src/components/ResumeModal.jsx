@@ -77,7 +77,7 @@ export default function ResumeModal({ open, onClose }) {
               PROFESSIONAL SUMMARY
             </p>
             <p className="text-zinc-300 leading-relaxed">
-              {highlightsData.aboutBio}
+              {highlightsData.resumeSummary}
             </p>
           </div>
 

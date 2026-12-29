@@ -4,9 +4,10 @@ import { personalData } from "../data/content";
 
 const NAV_ITEMS = [
   { id: "home", label: "Home" },
+  { id: "about", label: "About" },
   { id: "projects", label: "Projects" },
   { id: "work", label: "Work" },
-  { id: "about", label: "About" },
+  { id: "competitions", label: "Achievements" },
   { id: "connect", label: "Connect" },
 ];
 

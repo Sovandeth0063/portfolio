@@ -92,23 +92,6 @@
   animation: obsidian-marquee 26s linear infinite;
 }
 
-/* 3D flip card for lanyard pass */
-.perspective-1000 {
-  perspective: 1200px;
-}
-
-.preserve-3d {
-  transform-style: preserve-3d;
-}
-
-.backface-hidden {
-  backface-visibility: hidden;
-}
-
-.rotate-y-180 {
-  transform: rotateY(180deg);
-}
-
 /* Section glowing divider beam */
 .section-beam {
   height: 1px;

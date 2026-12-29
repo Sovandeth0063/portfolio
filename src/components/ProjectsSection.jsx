@@ -24,7 +24,7 @@ function ProjectVisual({ project }) {
         src={project.thumbnail}
         sizes="(min-width: 1024px) 340px, (min-width: 640px) 50vw, 100vw"
         alt={project.thumbnailAlt}
-        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+        className="h-full w-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-[1.05]"
       />
     </div>
   );
@@ -312,18 +312,18 @@ export function ProjectModal({ project, onClose }) {
 /** A real repository or page, not just the GitHub profile. */
 const hasOwnRepo = (url) => new URL(url).pathname.split("/").filter(Boolean).length > 1;
 
-function ProjectCard({ project, onOpen }) {
+function ProjectCard({ project, onOpen, delay }) {
   const link =
     "inline-flex min-h-[44px] items-center text-zinc-600 dark:text-zinc-400 underline decoration-zinc-400/60 dark:decoration-white/25 underline-offset-4 hover:text-zinc-950 dark:hover:text-white hover:decoration-current transition-colors";
 
   return (
-    <li>
+    <Reveal as="li" className="group" delay={delay} distance={32} duration={700}>
       <button
         type="button"
         onClick={onOpen}
         aria-label={`Open ${project.title}`}
         tabIndex={-1}
-        className="group block w-full overflow-hidden rounded-md ring-1 ring-black/10 dark:ring-white/10"
+        className="block w-full overflow-hidden rounded-md ring-1 ring-black/10 dark:ring-white/10 transition duration-500 ease-out group-hover:shadow-2xl group-hover:ring-black/25 dark:group-hover:ring-white/30 motion-safe:group-hover:-translate-y-1.5"
       >
         <ProjectVisual project={project} />
       </button>
@@ -365,7 +365,7 @@ function ProjectCard({ project, onOpen }) {
           </div>
         </div>
       </div>
-    </li>
+    </Reveal>
   );
 }
 
@@ -426,10 +426,12 @@ export default function ProjectsSection({ onSelectProject }) {
           id="project-grid"
           className="mt-8 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3"
         >
-          {shown.map((project) => (
+          {shown.map((project, idx) => (
+            // The filter is in the key so cards animate in again when it changes.
             <ProjectCard
-              key={project.id}
+              key={`${filter}-${project.id}`}
               project={project}
+              delay={(idx % 3) * 110}
               onOpen={() => onSelectProject(project)}
             />
           ))}

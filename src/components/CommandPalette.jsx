@@ -27,14 +27,15 @@ export default function CommandPalette({
   const items = useMemo(() => {
     const sections = [
       { id: "home", label: "Home — Hero & Portrait", type: "Section", href: "#home" },
-      { id: "projects", label: "01 · Projects", type: "Section", href: "#projects" },
-      { id: "work", label: "02 · Work Experience & Education", type: "Section", href: "#work" },
-      { id: "about", label: "03 · About Me", type: "Section", href: "#about" },
+      { id: "about", label: "01 · About Me", type: "Section", href: "#about" },
       { id: "skills", label: "About · Skills & Expertise", type: "Section", href: "#skills" },
       { id: "tech-stack", label: "About · Tech Stack", type: "Section", href: "#tech-stack" },
       { id: "credentials", label: "About · Credentials & Awards", type: "Section", href: "#credentials" },
       { id: "principles", label: "About · Engineering Principles", type: "Section", href: "#principles" },
-      { id: "connect", label: "04 · Connect & Contact", type: "Section", href: "#connect" },
+      { id: "projects", label: "02 · Projects", type: "Section", href: "#projects" },
+      { id: "work", label: "03 · Work Experience & Education", type: "Section", href: "#work" },
+      { id: "competitions", label: "04 · Competitions & Achievements", type: "Section", href: "#competitions" },
+      { id: "connect", label: "05 · Connect & Contact", type: "Section", href: "#connect" },
     ];
 
     const projectItems = projectsData.map((p) => ({

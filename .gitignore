@@ -6,3 +6,6 @@ dist/
 /certificate/
 /images/certificate/
 /draft/
+
+# Full résumé with referees' contact details; public/ has the shareable one
+/Hour_Sovandeth_Resume.pdf

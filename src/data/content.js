@@ -587,7 +587,7 @@ export const highlightsData = {
       index: "03 · HIGHLIGHT",
       value: "16",
       title: "Credentials & Honors",
-      detail: "Techo Scholar, AWS ML, Khmer Enterprise, IELTS 7.0 & E-Gen",
+      detail: "Techo Scholar, AWS ML, Khmer Enterprise, IELTS 7.0 & MoEYS",
     },
     {
       index: "04 · HIGHLIGHT",
@@ -599,7 +599,9 @@ export const highlightsData = {
   aboutHeadingPlain: "Crafting AI systems with",
   aboutHeadingItalic: "clarity & reliability",
   aboutBio:
-    "I'm Hour Sovandeth (@sovandeth0063), a Year 4 B.Sc. Data Science & Engineering student at Royal University of Phnom Penh (GPA 3.93). During my AI Engineering internship at the General Department of Customs and Excise (GDCE), I built a bilingual Khmer/English customs assistant using FastAPI, Qdrant, and Docker. My final-year thesis turns that gateway into an open-source multi-agent orchestrator benchmarked against LangGraph, AutoGen, and CrewAI.",
+    "During my AI Engineering internship at the General Department of Customs and Excise (GDCE), I built a bilingual Khmer/English customs assistant using FastAPI, Qdrant, and Docker. My final-year thesis turns that gateway into an open-source multi-agent orchestrator benchmarked against LangGraph, AutoGen, and CrewAI.",
+  resumeSummary:
+    "Year 4 B.Sc. Data Science & Engineering student at Royal University of Phnom Penh (GPA 3.93). During my AI Engineering internship at the General Department of Customs and Excise (GDCE), I built a bilingual Khmer/English customs assistant using FastAPI, Qdrant, and Docker. My final-year thesis turns that gateway into an open-source multi-agent orchestrator benchmarked against LangGraph, AutoGen, and CrewAI.",
   timeline: [
     {
       index: "01",
@@ -653,7 +655,7 @@ export const galleryData = {
   titlePlain: "Events &",
   titleItalic: "milestones",
   description:
-    "Moments from the E-Gen Competition Program, Khmer Enterprise University Venture Capital 2026, Tech-Tuesdays Hackathon, Techo Digital Talent Scholarship recognition, and bilingual AI showcases.",
+    "Moments from the E-Gen Competition Program, Khmer Enterprise University Venture Capital 2026, Techo Digital Talent Scholarship recognition, and bilingual AI showcases.",
   metaLine: "04 FEATURED FRAMES · 2023 – 2026",
   frames: [
     {
@@ -694,6 +696,314 @@ export const galleryData = {
     },
   ],
 };
+
+export const competitionsData = [
+  {
+    id: "uvc",
+    category: "competition",
+    result: "Participant",
+    name: "University Venture Capital 2026",
+    organizer: "Khmer Enterprise",
+    date: "August to November 2026",
+    detail:
+      "I joined this startup program with ReanMore, an AI homework assistant for primary school students. It explains each question step by step, so children can finish assignments on their own.",
+    certificate: "/certificate/khmer_enterprise_uvc_2026.webp",
+    photos: [
+      {
+        src: "/events/uvc-team.webp",
+        alt: "Three teammates holding certificates beside the ReanMore banner",
+      },
+      {
+        src: "/events/uvc-banner.webp",
+        alt: "Looking at the certificate next to the ReanMore banner",
+      },
+      {
+        src: "/events/uvc-certificate.webp",
+        alt: "University Venture Capital certificate from Khmer Enterprise",
+      },
+    ],
+  },
+  {
+    id: "egen",
+    category: "competition",
+    result: "Participant",
+    name: "E-Gen Competition Program 2025",
+    organizer: "Directorate General of Youth",
+    date: "February 2026",
+    detail:
+      "I entered with the Smart Sheep Sorter, a camera system that detects sheep, tracks each one and opens the right gate by size. It was trained and tested on toy sheep.",
+    projectId: "livestock-cv",
+    certificate: "/certificate/egen_competition_certificate.webp",
+    photos: [
+      {
+        src: "/events/egen-team.webp",
+        alt: "Team members sitting together at the conference table",
+      },
+      {
+        src: "/events/egen-laptop.webp",
+        alt: "Working on a laptop during the program",
+      },
+      {
+        src: "/events/egen-group.webp",
+        alt: "Group photo of the E-Gen participants",
+      },
+      {
+        src: "/events/egen-certificate.webp",
+        alt: "E-Gen Competition Program certificate of participation",
+      },
+    ],
+  },
+  {
+    id: "digital-literacy-volunteer",
+    category: "community",
+    result: "Volunteer Teacher",
+    name: "Digital Literacy Program — Volunteer Teacher",
+    organizer: "Ministry of Education, Youth and Sport (MoEYS)",
+    date: "May 2025 – February 2026",
+    detail:
+      "Taught high school students digital literacy, online safety—including Passkey account protection—and practical technology workflows alongside a volunteer teaching team.",
+    photos: [
+      {
+        src: "/events/digital-literacy-class.webp",
+        alt: "Selfie with a full high school classroom of students after a digital literacy session",
+      },
+      {
+        src: "/events/digital-literacy-stage.webp",
+        alt: "Presenting on stage about Passkey online account security to high school students",
+      },
+      {
+        src: "/events/digital-literacy-facilitator.webp",
+        alt: "Facilitating the workshop from the presenter table with a laptop",
+      },
+      {
+        src: "/events/digital-literacy-prep.webp",
+        alt: "Volunteer team reviewing pre-event slides during a preparation meeting",
+      },
+      {
+        src: "/events/digital-literacy-appreciation.webp",
+        alt: "Holding the framed MoEYS and Smart Digital Literacy Program certificate of appreciation",
+      },
+    ],
+  },
+  {
+    id: "ace-graduation",
+    category: "graduation",
+    result: "Pass with Distinction · IELTS 7.0",
+    name: "ACE General English Program Graduation",
+    organizer: "Australian Centre for Education (ACE) · IDP Cambodia",
+    date: "June 20, 2025",
+    detail:
+      "Graduated from the ACE General English Program with Pass with Distinction honors (verified certificate GEP-PP-25/1499), paired with an IELTS Academic Overall Band 7.0 (Listening 8.0, Reading 7.0, Writing 6.0, Speaking 6.0).",
+    certificate: "/certificate/ace_gep_distinction.webp",
+    photos: [
+      {
+        src: "/events/ace-ceremony-classmate.webp",
+        alt: "Standing with a classmate holding certificates at the ACE General English Program Graduation Ceremony",
+      },
+      {
+        src: "/events/ace-ceremony-flowers.webp",
+        alt: "At the ACE Graduation Ceremony arch holding the certificate alongside a graduation bouquet",
+      },
+      {
+        src: "/events/ace-certificate-outdoor.webp",
+        alt: "Holding the open ACE Certificate of Completion on campus",
+      },
+      {
+        src: "/events/ace-bouquet-certificate.webp",
+        alt: "Close-up of the ACE Pass with Distinction certificate and graduation flowers",
+      },
+      {
+        src: "/events/ace-verified-ielts.webp",
+        alt: "Verified ACE completion record and official IDP IELTS Overall 7.0 score breakdown",
+      },
+    ],
+  },
+  {
+    id: "step-graduation",
+    category: "graduation",
+    result: "Grade A Distinction",
+    name: "IT Academy STEP — UX/UI Design Graduation",
+    organizer: "IT Academy STEP Institute Cambodia",
+    date: "June 1, 2025",
+    detail:
+      "Completed the 20-hour intensive UX/UI Design short course with Grade A distinction, covering user research, wireframing, Figma prototyping, and human-centered interface systems.",
+    certificate: "/certificate/step_uiux_certificate.webp",
+    photos: [
+      {
+        src: "/events/step-class.webp",
+        alt: "Graduating UX/UI Design cohort holding certificates at IT Academy STEP Cambodia",
+      },
+      {
+        src: "/events/step-ceremony.webp",
+        alt: "Receiving the UX/UI Design certificate from the instructor at IT Academy STEP",
+      },
+      {
+        src: "/events/step-certificate.webp",
+        alt: "Official IT Academy STEP Certificate of Completion for the 20-hour UX/UI Design short course",
+      },
+    ],
+  },
+  {
+    id: "engineering-day",
+    category: "competition",
+    result: "3rd award",
+    name: "7th Engineering Day Awards",
+    organizer: "Faculty of Engineering, Royal University of Phnom Penh",
+    date: "October 26, 2024",
+    detail:
+      "Our team of five built a compost machine that uses sensors, a microcontroller and an air pump to keep food waste composting without constant checking. It placed third among first-year Data Science and Engineering projects.",
+    certificate: "/events/engineering-day-certificate.webp",
+    photos: [
+      {
+        src: "/events/engineering-day-stage.webp",
+        alt: "Student teams on stage as the third-place project is announced",
+      },
+      {
+        src: "/events/engineering-day-booth.webp",
+        alt: "The compost machine prototype and its poster at the exhibition",
+      },
+      {
+        src: "/events/engineering-day-certificate.webp",
+        alt: "Engineering Day certificate for the 3rd award",
+      },
+    ],
+  },
+  {
+    id: "western-gep-graduation",
+    category: "graduation",
+    result: "Advanced Course (L12) Graduate",
+    name: "Western International School — GEP Graduation",
+    organizer: "Western International School · General English Program",
+    date: "September 14, 2024",
+    detail:
+      "Graduated with the Class of 2024 after completing the General English Program Advanced Course (Level 12) at Western International School in Phnom Penh.",
+    photos: [
+      {
+        src: "/events/western-gep-stage.webp",
+        alt: "Receiving the gold-framed GEP Certificate of Completion on stage at Western International School",
+      },
+      {
+        src: "/events/western-gep-classmates.webp",
+        alt: "Six Class of 2024 graduates in caps and gowns holding framed certificates in front of the Western GEP backdrop",
+      },
+      {
+        src: "/events/western-gep-cohort.webp",
+        alt: "Full graduating GEP cohort holding certificates together on the auditorium stage",
+      },
+      {
+        src: "/events/western-gep-trio.webp",
+        alt: "Three graduates in caps, gowns, and sunglasses celebrating outdoors",
+      },
+      {
+        src: "/events/western-gep-certificate.webp",
+        alt: "Gold-framed Western International School Certificate of Completion for the Advanced Course L12",
+      },
+    ],
+  },
+  {
+    id: "caribou",
+    category: "competition",
+    result: "21st of 396",
+    name: "Caribou Mathematics Contest",
+    organizer: "Caribou Contests · New Generation School, Preah Sisowath High School",
+    date: "October 2021 – February 2023",
+    detail:
+      "Competed across six international math rounds from Grade 9/10 through Grade 11/12, earning multiple Top 50% certificates and peaking at 21st of 396 in January 2023 and 42nd of 374 in February 2023.",
+    certificate: "/certificate/caribou_math_contest.webp",
+    photos: [
+      {
+        src: "/events/caribou-21st-2023.webp",
+        alt: "Caribou Mathematics Contest Certificate of Achievement for ranking 21st of 396 in January 2023",
+      },
+      {
+        src: "/events/caribou-42nd-2023.webp",
+        alt: "Caribou Mathematics Contest Certificate of Achievement for ranking 42nd of 374 in February 2023",
+      },
+      {
+        src: "/events/caribou-top50-nov2022.webp",
+        alt: "Caribou Mathematics Contest Top 50% Certificate of Achievement from November 2022",
+      },
+      {
+        src: "/events/caribou-part-jan2022.webp",
+        alt: "Caribou Mathematics Contest Grade 9 and 10 Certificate of Participation from January 2022",
+      },
+      {
+        src: "/events/caribou-part-oct2021.webp",
+        alt: "Caribou Mathematics Contest Grade 9 and 10 Certificate of Participation from October 2021",
+      },
+    ],
+  },
+  {
+    id: "rubber-band-plane",
+    category: "competition",
+    result: "Participant",
+    name: "Rubber Band Plane Competition",
+    organizer: "Air & Tech Competitions · Union of Youth Federations of Cambodia (UYFC)",
+    date: "Air & Tech Show",
+    detail:
+      "Participated in the Air & Tech Competitions Rubber Band Plane Competition workshops and qualifying sessions, designing and testing lightweight rubber-band-powered planes.",
+    photos: [
+      {
+        src: "/events/rubber-band-plane-group.webp",
+        alt: "Group photo of participants and organizers in front of the Rubber Band Plane Competition banner",
+      },
+      {
+        src: "/events/rubber-band-plane-session-1.webp",
+        alt: "Students seated in the auditorium during the Rubber Band Plane Competition briefing",
+      },
+      {
+        src: "/events/rubber-band-plane-session-2.webp",
+        alt: "Participants and Air and Tech Competitions staff during the workshop session",
+      },
+    ],
+  },
+  {
+    id: "outstanding-students",
+    category: "competition",
+    result: "Participant",
+    name: '1st National Outstanding Student Competition ("Aspirations")',
+    organizer: "Ministry of Education, Youth and Sport (MoEYS)",
+    date: "December 10, 2021",
+    detail:
+      "Represented New Generation School, Preah Sisowath High School with a five-student team in MoEYS's first national project-based learning competition (បំណងប្រាថ្នា).",
+    certificate: "/certificate/aspirations_moeys_2021.webp",
+    photos: [
+      {
+        src: "/events/aspirations-event.webp",
+        alt: "School team taking a photo at the 1st National Outstanding Student Competition Aspirations event",
+      },
+      {
+        src: "/events/aspirations-team.webp",
+        alt: "Teammates holding their red Aspirations certificates outdoors in front of the event sign",
+      },
+      {
+        src: "/events/aspirations-selfie.webp",
+        alt: "Group selfie with teammates holding MoEYS competition certificates",
+      },
+      {
+        src: "/events/aspirations-certificate.webp",
+        alt: "Official MoEYS Certificate of Participation signed by the Minister of Education for the 1st National Outstanding Student Competition",
+      },
+    ],
+  },
+  {
+    id: "asean-data-explorer",
+    result: "Top 10 finalist",
+    name: "ASEAN Data Explorer",
+  },
+  {
+    id: "ai-in-motion",
+    result: "Top 30 finalist",
+    name: "AI in Motion",
+    detail: "Organized by First Wave",
+  },
+  {
+    id: "venture-spark",
+    result: "Competing",
+    name: "Venture Spark 2027",
+    detail: "Supported by RIC",
+  },
+];
 
 export const credentialsData = {
   summary:
@@ -852,11 +1162,11 @@ export const credentialsData = {
       index: "10",
       type: "certificate",
       issuer: "Caribou Contests",
-      title: "Caribou Mathematics Contest — Rank 21 / 396",
-      date: "Jan 2023",
+      title: "Caribou Mathematics Contest — Rank 21 / 396 (6 Rounds)",
+      date: "2021 – 2023",
       description:
-        "Ranked 21st of 396 in New Generation School, Preah Sisowath High School, at the Grade 11/12 level.",
-      tags: ["Mathematics", "Grade 11/12"],
+        "Competed across six rounds from Grade 9/10 through Grade 11/12 at New Generation School, Preah Sisowath High School, earning multiple Top 50% certificates and peaking at 21st of 396 and 42nd of 374.",
+      tags: ["Mathematics", "6 Rounds · 21st / 396"],
       image: "/certificate/caribou_math_contest.webp",
       pdfUrl: null,
       verifyUrl: "https://cariboutests.com",
@@ -923,23 +1233,8 @@ export const credentialsData = {
       featured: false,
     },
     {
-      id: "award-hackathon",
-      index: "15",
-      type: "award",
-      issuer: "Dept. of ICT",
-      title: "Tech-Tuesdays & Hack for Gov 4 Appreciation",
-      date: "2025 – 2026",
-      description:
-        "Civic tech and MSME platform rapid prototyping across national public-sector innovation hackathons.",
-      tags: ["Civic Tech", "Hackathon"],
-      image: "/certificate/hackathon_appreciation.webp",
-      pdfUrl: null,
-      verifyUrl: null,
-      featured: false,
-    },
-    {
       id: "award-silver-plate",
-      index: "16",
+      index: "15",
       type: "award",
       issuer: "Preah Sisowath · NGS",
       title: "Academic Excellence Silver Award & Earth Science Research",
@@ -948,6 +1243,21 @@ export const credentialsData = {
         "Honored with the Preah Sisowath High School Academic Excellence Silver Plate for BacII Grade B alongside New Generation School scientific research participation.",
       tags: ["Silver Award", "STEM Research"],
       image: "/certificate/itc_silver_award.webp",
+      pdfUrl: null,
+      verifyUrl: null,
+      featured: false,
+    },
+    {
+      id: "cert-aspirations",
+      index: "16",
+      type: "certificate",
+      issuer: "MoEYS Cambodia",
+      title: '1st National Outstanding Student Competition ("Aspirations")',
+      date: "Dec 2021",
+      description:
+        "Official Ministry of Education, Youth and Sport Certificate of Participation for representing New Generation School, Preah Sisowath High School in Cambodia's first national project-based learning competition.",
+      tags: ["National Competition", "Project-Based Learning"],
+      image: "/certificate/aspirations_moeys_2021.webp",
       pdfUrl: null,
       verifyUrl: null,
       featured: false,

@@ -21,9 +21,9 @@ export default function ConnectSection({ onOpenInquiry, onOpenResume }) {
 
   return (
     <section id="connect" className="relative pt-16 pb-24">
-      {/* Section Beam 04 · CONNECT */}
+      {/* Section Beam 05 · CONNECT */}
       <div className="mx-auto max-w-[1140px] px-5 sm:px-8 mb-16">
-        <BeamDivider label="04 · CONNECT" />
+        <BeamDivider label="05 · CONNECT" />
       </div>
 
       {/* Kinetic Editorial Banner (Screenshot 11 bottom) */}

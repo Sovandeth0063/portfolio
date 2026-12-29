@@ -20,7 +20,7 @@ export default function WorkSection() {
   return (
     <section id="work" className="relative py-20 sm:py-28 px-5 sm:px-8">
       <div className="mx-auto max-w-[1140px]">
-        <BeamDivider label="02 · WORK" className="mb-16" />
+        <BeamDivider label="03 · WORK" className="mb-16" />
 
         <div className="flex flex-wrap items-center justify-between gap-4 pb-8">
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-light tracking-tight text-zinc-950 dark:text-white leading-[1.06]">

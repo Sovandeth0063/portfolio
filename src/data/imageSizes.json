@@ -39,10 +39,6 @@
     1320,
     929
   ],
-  "/certificate/hackathon_appreciation.webp": [
-    1400,
-    788
-  ],
   "/certificate/itc_silver_award.webp": [
     1400,
     1867
@@ -98,5 +94,169 @@
   "/project/covers/khmer-tokenizer.webp": [
     1600,
     900
+  ],
+  "/events/engineering-day-stage.webp": [
+    1280,
+    853
+  ],
+  "/events/engineering-day-booth.webp": [
+    1280,
+    853
+  ],
+  "/events/engineering-day-certificate.webp": [
+    1280,
+    853
+  ],
+  "/events/uvc-team.webp": [
+    1280,
+    853
+  ],
+  "/events/uvc-banner.webp": [
+    1280,
+    853
+  ],
+  "/events/uvc-certificate.webp": [
+    1280,
+    853
+  ],
+  "/events/egen-group.webp": [
+    1280,
+    853
+  ],
+  "/events/egen-team.webp": [
+    1280,
+    853
+  ],
+  "/events/egen-laptop.webp": [
+    1280,
+    853
+  ],
+  "/events/egen-certificate.webp": [
+    1280,
+    853
+  ],
+  "/certificate/aspirations_moeys_2021.webp": [
+    1280,
+    960
+  ],
+  "/events/aspirations-certificate.webp": [
+    1280,
+    853
+  ],
+  "/events/aspirations-event.webp": [
+    1280,
+    853
+  ],
+  "/events/aspirations-team.webp": [
+    1280,
+    853
+  ],
+  "/events/aspirations-selfie.webp": [
+    1280,
+    853
+  ],
+  "/events/caribou-21st-2023.webp": [
+    1280,
+    853
+  ],
+  "/events/caribou-42nd-2023.webp": [
+    1280,
+    853
+  ],
+  "/events/caribou-top50-nov2022.webp": [
+    1280,
+    853
+  ],
+  "/events/caribou-part-jan2022.webp": [
+    1280,
+    853
+  ],
+  "/events/caribou-part-oct2021.webp": [
+    1280,
+    853
+  ],
+  "/events/ace-ceremony-classmate.webp": [
+    1280,
+    853
+  ],
+  "/events/ace-ceremony-flowers.webp": [
+    1280,
+    853
+  ],
+  "/events/ace-certificate-outdoor.webp": [
+    1280,
+    853
+  ],
+  "/events/ace-bouquet-certificate.webp": [
+    1280,
+    853
+  ],
+  "/events/ace-verified-ielts.webp": [
+    1280,
+    853
+  ],
+  "/events/step-class.webp": [
+    1280,
+    853
+  ],
+  "/events/step-ceremony.webp": [
+    1280,
+    853
+  ],
+  "/events/step-certificate.webp": [
+    1280,
+    853
+  ],
+  "/events/rubber-band-plane-group.webp": [
+    1280,
+    853
+  ],
+  "/events/rubber-band-plane-session-1.webp": [
+    1280,
+    853
+  ],
+  "/events/rubber-band-plane-session-2.webp": [
+    1280,
+    853
+  ],
+  "/events/digital-literacy-class.webp": [
+    1280,
+    853
+  ],
+  "/events/digital-literacy-stage.webp": [
+    1280,
+    853
+  ],
+  "/events/digital-literacy-facilitator.webp": [
+    1280,
+    853
+  ],
+  "/events/digital-literacy-prep.webp": [
+    1280,
+    853
+  ],
+  "/events/digital-literacy-appreciation.webp": [
+    1280,
+    853
+  ],
+  "/events/western-gep-stage.webp": [
+    1080,
+    720
+  ],
+  "/events/western-gep-classmates.webp": [
+    1280,
+    853
+  ],
+  "/events/western-gep-cohort.webp": [
+    1280,
+    853
+  ],
+  "/events/western-gep-trio.webp": [
+    1280,
+    853
+  ],
+  "/events/western-gep-certificate.webp": [
+    1280,
+    853
   ]
 }

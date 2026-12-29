@@ -263,7 +263,7 @@ export default function Hero({ theme, onOpenCommand, onOpenInquiry }) {
       {/* Bottom Scroll Cue */}
       <div className="relative z-10 flex justify-center">
         <a
-          href="#projects"
+          href="#about"
           className="animate-scroll-cue inline-flex items-center font-mono text-[12px] uppercase tracking-[0.26em] text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-200 transition-colors"
         >
           SCROLL

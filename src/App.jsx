@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import ProjectsSection, { ProjectModal } from "./components/ProjectsSection";
 import WorkSection from "./components/WorkSection";
+import CompetitionsSection from "./components/CompetitionsSection";
 import { TechModal } from "./components/TechStackSection";
 import HighlightsSection from "./components/HighlightsSection";
 import ConnectSection from "./components/ConnectSection";
@@ -71,14 +72,14 @@ export default function App() {
           onOpenCommand={() => setCommandOpen(true)}
           onOpenInquiry={() => setInquiryOpen(true)}
         />
-        <ProjectsSection onSelectProject={setSelectedProject} />
-        <WorkSection />
         <HighlightsSection
           onSelectProject={setSelectedProject}
           onSelectTech={setSelectedTech}
-          onOpenResume={() => setResumeOpen(true)}
           onOpenInquiry={() => setInquiryOpen(true)}
         />
+        <ProjectsSection onSelectProject={setSelectedProject} />
+        <WorkSection />
+        <CompetitionsSection onSelectProject={setSelectedProject} />
         <ConnectSection
           onOpenInquiry={() => setInquiryOpen(true)}
           onOpenResume={() => setResumeOpen(true)}
